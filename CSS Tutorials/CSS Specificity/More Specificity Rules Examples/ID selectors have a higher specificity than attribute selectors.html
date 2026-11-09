@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>ID selectors have a higher specificity than attribute selectors </title>
+	<style>
+		div#a{background-color: green;}
+		#a{background-color: yellow;}
+		div[id=a]{background-color: blue;}
+	</style>
+</head>
+
+<body>
+	<div id="a">This is a div</div>
+</body>
+</html>

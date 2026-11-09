@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>CSS outline color HSL Values </title>
+	<style>
+		p.ex1{
+			border: 2px solid black;
+			outline-style: solid;
+			outline-color: hsl(0,100%,50%); /* red */
+		}
+		
+		p.ex2{
+			border: 2px solid black;
+			outline-style: dotted;
+			outline-color: hsl(250,100%,50%); 
+		}
+		
+		p.ex3{
+			border: 2px solid black;
+			outline-style: solid;
+			outline-color: hsl(0, 0%,73%);
+		}
+	</style>
+</head>
+
+<body>
+	<h2>The outline-color Property</h2>
+	<p>The color of the outline can also be specified using HSl values:</p>
+	
+	<p class="ex1">A solid red outline.</p>
+	<p class="ex2">A dotted blue outline.</p>
+	<p class="ex3">A solid gray outline.</p>
+</body>
+</html>

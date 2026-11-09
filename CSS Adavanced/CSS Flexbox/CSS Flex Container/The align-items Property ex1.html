@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>The align-items Property ex1</title>
+	<style>
+		.flex-container{
+			display: flex;
+			height: 200px;
+			align-items: flex-start;
+			background-color: darkblue;
+		}
+		
+		.flex-container >div{
+			background-color: #f1f1f1;
+			width: 100px;
+			margin: 10px;
+			text-align: center;
+			line-height: 75px;
+			font-size: 30px;
+		}
+	</style>
+</head>
+
+<body>
+	<h1>The align-items Property</h1>
+
+		<p>The "align-items: flex-start;" aligns the flex items at the top of the container:</p>
+
+		<div class="flex-container">
+		  <div>1</div>
+		  <div>2</div>
+		  <div>3</div>  
+		</div>
+</body>
+</html>

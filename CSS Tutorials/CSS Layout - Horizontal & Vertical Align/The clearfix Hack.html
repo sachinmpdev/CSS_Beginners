@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>The clearfix Hack</title>
+	<style>
+		div{
+			border: 3px solid #4caf50;
+			padding: 5px;
+		}
+		
+		.img1{
+			float: right;
+		}
+		
+		.img2{
+			float: right;
+		}
+		
+		.clearfix::after{
+			content: "";
+			clear: both;
+			display: block;
+		}
+		 
+	</style>
+</head>
+
+<body>
+	<h2>Without Clearfix</h2>
+	
+	<p>This image is floated to the right. It is also taller than the element containg it, so it overflows outside of its container:</p>
+	
+	<div>
+	   <img class="img1" src="images/pineapple.jpg" alt="pineapple" width="170" height="170">
+		Lorem ipsum dolor sit amet,consecteur adipiscing elit. Phasellus imperdiet... 
+	</div>
+	
+	<h2 style="clear: right">With New Modern Clearfix</h2>
+	<p>Add the clearfix hack to the containing element,to fix this problem:</p>
+	
+	<div class="clearfix">
+	   <img class="img2" src="images/pineapple.jpg" alt="pineapple" width="170" height="170">
+	    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus imperdiet...
+	</div>
+	
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+	<title>style links example</title>
+	<style>
+		/* unvisited link */
+		a:link {
+			color: red;
+		}
+		
+		/* visited link */
+		a:visited{
+			color: green;
+		}
+		
+		/* mouse over link */
+		a:hover{
+			color: hotpink;
+		}
+		
+		/* selected link */
+		a:active{
+			color: blue;
+		}
+		
+	</style>
+</head>
+
+<body>
+	<h2>Styling a link depending on state</h2>
+	
+	<p><b><a href="default.asp" target="_blank">This is a link</a></b></p>
+	
+	<p><b>Note:</b> a:hover MUST come after a:link and a:visited in the CSS  defination in order to be effective.</p>
+	
+	<p><b>Note:</b>a: hover MUST come after in the CSS defination in order to be effective.</p>
+	
+</body>
+</html>

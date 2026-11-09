@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Nesting Counters</title>
+	<style>
+		body{
+			counter-reset: section;
+		}
+		
+		h1{
+			counter-reset: subsection;
+		}
+		
+		h1::before{
+			counter-increment: section;
+			content: "Section " counter(section) ". ";
+		}
+		
+		h2::before{
+			counter-increment: subsection;
+			content: counter(section) "." counter(subsection) " ";
+		}
+	</style>
+</head>
+
+<body>
+	
+	<h1>HTML/CSS Tutorials</h1>
+	<h2>HTML</h2> 
+	<h2>CSS</h2> 
+	<h2>Bootstrap</h2> 
+	<h2>W3.CSS</h2> 
+	
+	<h1>Scripting Tutorials</h1>
+	<h2>Javascript</h2>
+	<h2>jQuery</h2>
+	<h2>Reach</h2>	 
+	
+	<h1>Programming Tutorial</h1>
+	<h2>Python</h2>
+	<h2>Java</h2>
+	<h2>c++</h2>
+	
+</body>
+</html>
